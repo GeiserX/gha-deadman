@@ -40,6 +40,18 @@ Everything below is on the site, https://geiserx.github.io/gha-deadman/.
 - [Troubleshooting](https://geiserx.github.io/gha-deadman/troubleshooting/): the alert that never arrived, a fork that does not run, a late or missing run
 - [Development](https://geiserx.github.io/gha-deadman/development/): the tests, the rules for changes, and the docs build
 
+## Support this project
+
+**Disclosure.** The hosting links below are affiliate links: if you sign up through them, the maintainer earns a commission at no extra cost to you.
+
+- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): 20% off your first plan with the code `ZETQINFOOMAB`.
+- [Railway](https://railway.com?referralCode=QfZlHJ): $20 of starter credit.
+- Every other offer is on the [referrals hub](https://geiserx.github.io/referrals/) and the [support page](https://geiserx.github.io/gha-deadman/support/).
+
+[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware you already have. What it earns depends on your country, ISP and hardware. Its sign-up links are referral links that also support these projects.
+
+A star on [GitHub](https://github.com/GeiserX/gha-deadman) helps other people find the project. You can also back the work on [GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+
 ## License
 
 [GPL-3.0-or-later](LICENSE)
