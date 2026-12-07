@@ -92,7 +92,7 @@ The workflow asks for a run every 10 minutes; GitHub decides when it actually ru
 
 ## Support this project
 
-gha-deadman is free. Hosting offers with a discount for you, CashPilot, and the ways to back the work directly are on [Support this project](support.md).
+gha-deadman is free. CashPilot, the referrals hub and the direct ways to back the work are on [Support this project](support.md).
 
 ## License
 
