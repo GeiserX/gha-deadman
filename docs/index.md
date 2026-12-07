@@ -90,6 +90,10 @@ The workflow asks for a run every 10 minutes; GitHub decides when it actually ru
 - A security problem: follow the [security policy](https://github.com/GeiserX/gha-deadman/blob/main/SECURITY.md), never a public issue.
 - Changing the script or the docs: [Development](development.md).
 
+## Support this project
+
+gha-deadman is free. Hosting offers with a discount for you, CashPilot, and the ways to back the work directly are on [Support this project](support.md).
+
 ## License
 
 gha-deadman is released under the [GPL-3.0-or-later](https://github.com/GeiserX/gha-deadman/blob/main/LICENSE) license.
