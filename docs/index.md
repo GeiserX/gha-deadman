@@ -90,9 +90,9 @@ The workflow asks for a run every 10 minutes; GitHub decides when it actually ru
 - A security problem: follow the [security policy](https://github.com/GeiserX/gha-deadman/blob/main/SECURITY.md), never a public issue.
 - Changing the script or the docs: [Development](development.md).
 
-## Support this project
+## Useful tools & discounts
 
-gha-deadman is free. CashPilot, the referrals hub and the direct ways to back the work are on [Support this project](support.md).
+Looking for faster multi-region uptime checks, or a VPS (up to 20% off) for the service gha-deadman watches? See [Tools & Discounts](tools.md).
 
 ## License
 
