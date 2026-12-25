@@ -1,3 +1,8 @@
+---
+title: "Uptime monitoring tools, VPS hosting, and companion apps"
+description: "Recommended faster multi-region uptime monitoring with Better Stack, discounted Hostinger VPS hosting for monitored services, and ways to support."
+---
+
 # Useful tools & discounts
 
 Tools and discounts that pair well with gha-deadman, for faster checks than GitHub's schedule allows and for hosting what it watches.

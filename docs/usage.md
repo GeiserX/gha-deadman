@@ -1,3 +1,8 @@
+---
+title: "Telegram alert messages and the Actions outage log"
+description: "See the exact Telegram messages sent on outage, hourly reminders, and recovery, and read the deadman workflow run history as a stateless outage log."
+---
+
 # Usage
 
 Once the secrets are in place, there is nothing to run. Steady state sends nothing; you hear from gha-deadman only when the target changes state or stays down.

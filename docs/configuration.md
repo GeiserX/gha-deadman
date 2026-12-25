@@ -1,3 +1,8 @@
+---
+title: "Configure probe attempts, timeouts, and re-alert cadence"
+description: "Reference for scripts/check.sh environment variables: PROBE_ATTEMPTS, PROBE_RETRY_DELAY, PROBE_TIMEOUT, REALERT_SECONDS, WORKFLOW_FILE, and the cron."
+---
+
 # Configuration
 
 The three secrets (`TARGET_URL`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`) are in [Getting started](getting-started.md). Everything else is an environment variable in `scripts/check.sh` (override it in the workflow if needed):

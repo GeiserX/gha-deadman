@@ -1,4 +1,6 @@
 ---
+title: "GitHub Actions dead-man's switch with Telegram alerts"
+description: "Free dead-man's switch on GitHub Actions that probes a URL from GitHub runners and alerts you on Telegram when your monitoring server stops answering."
 hide:
   - navigation
 ---
