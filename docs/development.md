@@ -1,3 +1,8 @@
+---
+title: "Run shellcheck, mocked bash tests, and strict docs builds"
+description: "Test scripts/check.sh locally with shellcheck and mocked curl/gh shims in scripts/test.sh, follow stateless design rules, and build the Zensical docs."
+---
+
 # Development
 
 All the logic is in `scripts/check.sh`. The `deadman` workflow runs it; `keepalive` only calls the GitHub API.

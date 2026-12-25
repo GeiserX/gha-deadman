@@ -1,3 +1,8 @@
+---
+title: "Fix missing Telegram alerts, disabled forks, and 301s"
+description: "Diagnose curl exit codes, Telegram 400/401/403 errors, missing secrets, disabled fork workflows, 60-day inactivity stops, and cached or 301 responses."
+---
+
 # Troubleshooting
 
 Every answer starts in the same place: Actions > deadman > the run > the `Probe target` step. The script prints `status: up` or `status: down`, `telegram: sent` after each message Telegram accepted, and `curl`'s error line when a Telegram request fails. A failed probe prints `probe: attempt 1/2 failed (curl exit 6, HTTP 000)` instead of `curl`'s error line, because that line names the target's host. The common exit codes: 6, the name does not resolve; 7, the connection was refused; 28, it timed out; 22, the server answered with the HTTP status shown.

@@ -1,3 +1,8 @@
+---
+title: "Fork, set Telegram secrets, and test your first alert"
+description: "Fork gha-deadman into a public repo, create a Telegram bot, add TARGET_URL, TELEGRAM_BOT_TOKEN, and TELEGRAM_CHAT_ID secrets, and trigger a test alert."
+---
+
 # Getting started
 
 gha-deadman needs a public GitHub repository (for free Actions minutes) and a Telegram bot. Nothing runs on your own machines.

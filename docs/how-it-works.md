@@ -1,3 +1,8 @@
+---
+title: "How stateless run-history state and cron delays work"
+description: "Understand how check.sh reads workflow run history for state, why keepalive prevents 60-day cron disable, and how GitHub Actions delays scheduled runs."
+---
+
 # How it works
 
 You run a monitoring server (Uptime Kuma, Prometheus, whatever) that alerts you when things break. But who alerts you when the monitoring server breaks? gha-deadman runs outside your network, on GitHub's runners, and watches a URL that is only healthy while your watcher is healthy.
